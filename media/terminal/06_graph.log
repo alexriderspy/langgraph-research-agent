@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro langgraph-research-agent % python draw_graph.py
+$ python draw_graph.py
 W1021 07:51:02.695000 92746 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
                  +-----------+             
                  | __start__ |             

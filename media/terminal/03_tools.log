@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro langgraph-research-agent % python try_tools.py
+$ python try_tools.py
 W1021 07:50:33.664000 92272 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 
 == search_arxiv: 3 hits ==

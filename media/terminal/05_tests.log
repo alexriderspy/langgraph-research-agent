@@ -1,8 +1,8 @@
-sreemanti@MacBook-Pro langgraph-research-agent % python -m pytest -v
+$ python -m pytest -v
 ============================= test session starts ==============================
 platform darwin -- Python 3.12.7, pytest-9.1.1, pluggy-1.7.0 -- /private/tmp/claude-502/-Users-sreemanti-Documents-Youtube-and-Insta/90394c69-ec99-42d7-9ec8-69f167dbfd51/scratchpad/venv/bin/python
 cachedir: .pytest_cache
-rootdir: /Users/sreemanti/Documents/Youtube and Insta/videos/research-agent/project
+rootdir: /path/to/research-agent
 plugins: langsmith-0.14.11, anyio-4.15.1
 collecting ... collected 8 items
 

@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro langgraph-research-agent % python run.py How is machine learning used to detect faults in centrifugal pumps?
+$ python run.py How is machine learning used to detect faults in centrifugal pumps?
 W1021 08:04:17.063000 96571 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 [   0.0s] recall: 0 notes from past research
 [   6.8s] plan: 3 sub-questions

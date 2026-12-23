@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro langgraph-research-agent % ollama show qwen2.5:7b
+$ ollama show qwen2.5:7b
   Model
     architecture        qwen2     
     parameters          7.6B      

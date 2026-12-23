@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro langgraph-research-agent % python run.py Which sensors and signals give early warning of pump faults?
+$ python run.py Which sensors and signals give early warning of pump faults?
 W1021 08:07:41.953000 96791 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 [   0.2s] recall: 2 notes from past research
 [   8.1s] plan: 3 sub-questions
