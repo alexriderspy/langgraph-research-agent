@@ -1,6 +1,7 @@
 """One function per node. Each takes the state and returns only the keys it changes."""
+import re
+
 from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
-from rapidfuzz import fuzz
 
 from agent import citations, prompts
 from agent.config import settings
@@ -65,9 +66,14 @@ def read(state: ResearchState) -> dict:
                      + [f"   {p['kind']:9} {p['title'][:80]}" for p in pages]}
 
 
+def plain(text: str) -> str:
+    """Lowercase words and numbers only, so spaces and commas can't matter."""
+    return " ".join(re.findall(r"\w+", text.lower()))
+
+
 def quote_found(quote: str, text: str) -> bool:
-    """The quote must really be in the page (allowing small whitespace or punctuation changes)."""
-    return len(quote) > 20 and fuzz.partial_ratio(quote.lower(), text.lower()) >= 90
+    """The quote must be in the page word for word. "95" can't become "85", and nobody can slip in a "not"."""
+    return len(quote) > 20 and f" {plain(quote)} " in f" {plain(text)} "
 
 
 def take_notes(state: ResearchState) -> dict:

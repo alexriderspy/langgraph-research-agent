@@ -43,3 +43,10 @@ def test_quote_must_be_in_the_page():
     page = "Intro. Cavitation occurs when the local pressure drops below the vapour pressure. More text."
     assert quote_found("Cavitation occurs when the local pressure drops below the vapour pressure", page)
     assert not quote_found("Cavitation is caused by aliens visiting the pump station", page)
+
+
+def test_small_changes_to_a_quote_are_caught():
+    page = "Adaptive thresholds were calculated as the 95th percentile of historical sensor values, every day."
+    assert quote_found("thresholds were calculated as the  95th percentile of historical sensor values", page)
+    assert not quote_found("thresholds were calculated as the 85th percentile of historical sensor values", page)
+    assert not quote_found("thresholds were not calculated as the 95th percentile of historical sensor values", page)
